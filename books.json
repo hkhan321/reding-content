@@ -1,0 +1,21 @@
+[
+  {
+    "id": "book_1",
+    "title": "Sample Book: Habit Reading",
+    "author": "Your Content",
+    "description": "A sample book showing Instagram/Facebook-style learning flow.",
+    "category": "Personal Growth",
+    "chapters": [
+      {
+        "id": "chapter_1",
+        "title": "Chapter 1: Why Small Reading Habits Matter",
+        "rawText": "A good reading app should not feel like a textbook. It should feel like a calm, useful feed.\n\nInstead of showing a full chapter at once, the chapter is split into reading cards.\n\nThe goal is not fast scrolling only. The goal is comfortable reading."
+      },
+      {
+        "id": "chapter_2",
+        "title": "Chapter 2: Designing the Reading Flow",
+        "rawText": "Long chapters become easier when they are divided into smaller pieces.\n\nA single card should focus on one idea only.\n\nThe feed should always show progress."
+      }
+    ]
+  }
+]
