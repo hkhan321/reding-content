@@ -1,20 +1,93 @@
 [
   {
-    "id": "book_1",
-    "title": "Sample Book: Habit Reading",
-    "author": "Your Content",
-    "description": "A sample book showing Instagram/Facebook-style learning flow.",
-    "category": "Personal Growth",
+    "id": "quran_main",
+    "title": "The Noble Quran",
+    "category": "Quran",
+    "contentMode": "quran_api",
+    "author": "",
+    "description": "Read the Quran verse by verse with optional translation.",
+    "quranConfig": {
+      "provider": "alquran_cloud",
+      "baseUrl": "https://api.alquran.cloud/v1",
+      "arabicEdition": "quran-uthmani",
+      "translationEdition": "en.sahih",
+      "translationDefaultVisible": false
+    }
+  },
+  {
+    "id": "islamic_book_1",
+    "title": "Sample Islamic Book",
+    "category": "Islamic Books",
+    "contentMode": "chapters",
+    "author": "Author Name",
+    "description": "A sample Islamic book with chapters.",
     "chapters": [
       {
         "id": "chapter_1",
-        "title": "Chapter 1: Why Small Reading Habits Matter",
-        "rawText": "A good reading app should not feel like a textbook. It should feel like a calm, useful feed.\n\nInstead of showing a full chapter at once, the chapter is split into reading cards.\n\nThe goal is not fast scrolling only. The goal is comfortable reading."
+        "title": "Chapter 1: Sincerity",
+        "blocks": [
+          {
+            "type": "text",
+            "headline": "Key Idea",
+            "text": "Sincerity means doing actions for the sake of Allah alone."
+          },
+          {
+            "type": "reflection",
+            "headline": "Reflect",
+            "text": "Ask yourself: am I seeking Allah's pleasure in this action?"
+          }
+        ]
       },
       {
         "id": "chapter_2",
-        "title": "Chapter 2: Designing the Reading Flow",
-        "rawText": "Long chapters become easier when they are divided into smaller pieces.\n\nA single card should focus on one idea only.\n\nThe feed should always show progress."
+        "title": "Chapter 2: Patience",
+        "blocks": [
+          {
+            "type": "text",
+            "headline": "Key Idea",
+            "text": "Patience is strength with trust in Allah."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story_1",
+    "title": "A Story of Trust in Allah",
+    "category": "Islamic Stories",
+    "contentMode": "direct_cards",
+    "author": "",
+    "description": "A short Islamic story with lessons in tawakkul.",
+    "cards": [
+      {
+        "type": "story",
+        "headline": "The Beginning",
+        "text": "There was once a believer who placed his trust in Allah during a difficult time."
+      },
+      {
+        "type": "lesson",
+        "headline": "Lesson",
+        "text": "True trust in Allah means taking the right steps while relying on Him."
+      }
+    ]
+  },
+  {
+    "id": "content_1",
+    "title": "Daily Reminder: Patience",
+    "category": "Islamic Content",
+    "contentMode": "direct_cards",
+    "author": "",
+    "description": "Short Islamic reminder cards.",
+    "cards": [
+      {
+        "type": "reminder",
+        "headline": "Be Patient",
+        "text": "Patience is not passive. It is strength with trust in Allah."
+      },
+      {
+        "type": "action",
+        "headline": "Today’s Action",
+        "text": "Pause before reacting, and make dua for calmness."
       }
     ]
   }
